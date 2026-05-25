@@ -1,0 +1,29 @@
+NomeRegione	NomeReseller	Somma di Quantita	Somma di ImportoTotale	Somma di Profitto
+Lazio	GlobalShop Roma	20	2.400,00 €	1.400,00 €
+Lazio Totale		20	2.400,00 €	1.400,00 €
+Lombardia	TechStore Milano	15	20.000,00 €	7.500,00 €
+Lombardia Totale		15	20.000,00 €	7.500,00 €
+Piemonte	ElettroNord Torino	18	2.850,00 €	1.020,00 €
+Piemonte Totale		18	2.850,00 €	1.020,00 €
+(vuoto)				
+Totale complessivo		53	25.250,00 €	9.920,00 €
+				
+				
+ProdottoID	NomeProdotto	NomeSottocategoria	NomeCategoria	
+3	Giacca a vento	Giacche	Abbigliamento	
+1	iPhone 15	Smartphone	Elettronica	
+2	MacBook Pro	Computer	Elettronica	
+4	Smart TV 4K	Televisori	Elettronica	
+5	T-Shirt Sport	Magliette	Abbigliamento	
+				
+				
+NomeCategoria	NomeProdotto	Somma di Quantita	Somma di ImportoTotale	Somma di Profitto
+Abbigliamento	T-Shirt Sport	15	450,00 €	270,00 €
+Abbigliamento Totale		15	450,00 €	270,00 €
+Elettronica	iPhone 15	10	10.000,00 €	4.000,00 €
+	MacBook Pro	5	10.000,00 €	3.500,00 €
+	Smart TV 4K	3	2.400,00 €	750,00 €
+Elettronica Totale		18	22.400,00 €	8.250,00 €
+Giacca a vento	Giacca a vento	20	2.400,00 €	1.400,00 €
+Giacca a vento Totale		20	2.400,00 €	1.400,00 €
+Totale complessivo		53	25.250,00 €	9.920,00 €
